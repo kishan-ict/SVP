@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Admissions | Sarvadnya Vidyapeeth</title>
+  <meta name="description" content="Contact Sarvadnya Vidyapeeth Primary and High School, Talikote. Admissions open for Nursery to Class 10." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-bar"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="nav-group nav-left">
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academics</a>
+        <a href="pillars.html">Five Pillars</a>
+      </nav>
+      <a href="index.html" class="brand-center">
+        <span class="logo-circle"><img src="assets/logo.png" alt="Sarvadnya Vidyapeeth Logo" /></span>
+        <span class="brand-text"><strong>SARVADNYA VIDYAPEETH</strong><small>TALIKOTE • EST. 2004</small></span>
+      </a>
+      <nav class="nav-group nav-right">
+        <a href="tour.html">Campus Tour</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="#enquire" class="nav-cta">Admissions</a>
+      </nav>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="academics.html">Academics</a>
+      <a href="pillars.html">Five Pillars</a>
+      <a href="tour.html">Campus Tour</a>
+      <a href="contact.html">Contact &amp; Admissions</a>
+    </div>
+  </header>
+
+  <section class="enquire-section" id="enquire">
+    <div class="container enquire-grid">
+      <div class="enquire-info">
+        <p class="eyebrow-light">ENQUIRE NOW</p>
+        <h2>HELP YOUR CHILD<br />BECOME THE BEST<br />VERSION OF ONESELF</h2>
+        <p class="enquire-desc">
+          Admissions open for Nursery, Kindergarten, Primary, Upper Primary, and High School (English &amp; Kannada Medium).
+          School opens at 9:00 AM.
+        </p>
+        <div class="contact-quick">
+          <p><strong>Phone:</strong> <a href="tel:+919663631780">+91 96636 31780</a> / <a href="tel:+917899557918">+91 78995 57918</a></p>
+          <p><strong>Address:</strong> Basavan Bagewadi Road, Behind Mallikarjun Petrol Bunk, Talikote – 586214, Dist: Vijayapura, Karnataka</p>
+          <p><strong>YouTube:</strong> <a href="https://www.youtube.com/@sarvadnyavidyapeeth" target="_blank" rel="noopener">@sarvadnyavidyapeeth</a></p>
+        </div>
+      </div>
+
+      <form class="enquire-form" id="enquireForm">
+        <input type="text" name="name" placeholder="STUDENT / PARENT NAME" required />
+        <input type="email" name="email" placeholder="EMAIL ADDRESS" />
+        <input type="tel" name="phone" placeholder="PHONE NUMBER" required />
+        <textarea name="message" rows="4" placeholder="CLASS APPLYING FOR &amp; MESSAGE" required></textarea>
+        <button type="submit" class="btn-send">SEND ENQUIRY &rarr;</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="map-section" aria-label="School Location Map">
+    <iframe
+      title="Sarvadnya Vidyapeeth Talikote Location"
+      src="https://www.google.com/maps?q=Talikote,+Vijayapura,+Karnataka+586214&output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen>
+    </iframe>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Sarvadnya Vidyapeeth Primary and High School, Talikote. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
