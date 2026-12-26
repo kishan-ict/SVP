@@ -1137,7 +1137,8 @@ a {
 }
 
 @media (max-width: 640px) {
-  .welcome-card { padding: 28px 22px; margin-top: -40px; }
+  .welcome-card { padding: 24px 20px; margin-top: 12px; }
+  .welcome-card .logo-circle { display: none; }
   .welcome-grid,
   .two-col-text,
   .we-are-grid,
@@ -1145,6 +1146,9 @@ a {
   .curriculum-grid,
   .pillars-grid,
   .gallery-grid,
-  .stats-row,
-  .footer-links-grid { grid-template-columns: 1fr; }
+  .stats-row { grid-template-columns: 1fr; }
+  .site-footer { padding: 28px 0 18px; }
+  .footer-top { gap: 16px; padding-bottom: 18px; }
+  .footer-summary { display: none; }
+  .footer-links-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; padding: 18px 0; }
 }
